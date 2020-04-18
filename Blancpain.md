@@ -4,7 +4,7 @@ Blancpain luôn nức danh sở hữu việc chế tác những dòng đồng h�
 
 Jehan-Jacques Blancpain, người khởi đầu cung ứng đồng hồ bỏ túi từ năm 1735 từ nhà riêng của mình ở Villeret, Thụy Sĩ là 1 trong những tiền thân trong toàn cầu của ngành nghề đồng hồ xa xỉ Thụy Sĩ.
 
-->  http://bit.ly/donghoblancpain 
+->  http://bit.ly/donghoblancpain
 
 Gia đình Blancpain vẫn duy trì cung ứng trong bảy thế hệ, cho đến năm 1932. trong thời gian này, tầm nhìn của người sáng lập ban sơ, sự tận tâm với sự xuất sắc và sự tiếp tục hoàn thiện của phong trào phức tạp đã được củng cố.
 
